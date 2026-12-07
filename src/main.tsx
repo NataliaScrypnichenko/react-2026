@@ -35,7 +35,7 @@ createRoot(document.getElementById('root')!).render(
         він отримує інформацію про всі маршрути та визначає,
         який компонент потрібно показати користувачу залежно від адреси сторінки
         router зліва — назва властивості компонента RouterProvider.
-        routes справа — твоя змінна, яку ти імпортувала з файлу routes.tsx.
+        routes справа — змінна, яку імпортую з файлу routes.tsx.
         */}
         <RouterProvider router={routes}/>
 
